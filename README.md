@@ -1,0 +1,1 @@
+# cryptosphere-index-manager
